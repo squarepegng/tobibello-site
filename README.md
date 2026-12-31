@@ -6,9 +6,9 @@ No build step, no Framer. Everything it needs (fonts, images) is inside this fol
 ## Files
 
 - `index.html` – the homepage
-- `work/<project>/index.html` – the four case studies
+- `work/<project>/index.html` – the case studies
 - `assets/styles.css` – all styling (colours and fonts are at the top)
-- `assets/site.js` – menu, scroll-in animations, logo ticker, testimonial slider
+- `assets/site.js` – theme, menu, light scroll-in, case-study video
 - `assets/images/`, `assets/fonts/` – every image and font, saved locally
 
 ## Preview on your computer
