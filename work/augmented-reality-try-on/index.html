@@ -7,7 +7,16 @@
 <meta name="description" content="A product design case study for FitVision, an augmented reality fitting room that lets shoppers scan, try on clothes virtually, and judge fit before buying.">
 <meta name="author" content="Tobi John Bello">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {
+  try {
+    if (localStorage.getItem("theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
+  } catch (e) {}
+})();
+</script>
 <link rel="canonical" href="https://tobibello.pages.dev/work/augmented-reality-try-on/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tobi John Bello">
@@ -22,10 +31,45 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Augmented Reality Try-On","url":"https://tobibello.pages.dev/work/augmented-reality-try-on/","author":{"@type":"Person","name":"Tobi John Bello","url":"https://tobibello.pages.dev/"},"image":"https://tobibello.pages.dev/assets/images/9REVzFUQ6uCuavGl8Y809GJALQE.png"}</script>
 <link rel="icon" href="../../assets/images/3a0TsaIyMQbZR7j9urEglnDvk4.png">
 <link rel="preload" href="../../assets/fonts/Geist-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/styles.css?v=20261231e">
+<link rel="stylesheet" href="../../assets/styles.css?v=20261231e5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side">
+    <div>
+      <p class="side-name"><a href="../../">Tobi John Bello</a></p>
+      <p class="role">Design Engineer</p>
+    </div>
+    <nav aria-label="Primary">
+      <a href="../../#work">Work</a>
+      <a href="../../#garden">Garden</a>
+      <a href="../../#contact">Contact</a>
+      <a href="mailto:tobijohnbello@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/tobi-john-bello-57268a89/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/squarepegng" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://drive.google.com/file/d/1iekWeo_3zpn9Skbzlo8CNJSTTVPYmExJ/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="theme-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <mask id="theme-cut">
+          <rect width="24" height="24" fill="#fff"></rect>
+          <circle class="theme-cutout" cx="24" cy="3" r="6.2" fill="#000"></circle>
+        </mask>
+        <circle class="theme-core" cx="12" cy="12" r="4.25" fill="currentColor" mask="url(#theme-cut)"></circle>
+        <g class="theme-rays" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M12 2.4v2.1"></path>
+          <path d="M12 19.5v2.1"></path>
+          <path d="M2.4 12h2.1"></path>
+          <path d="M19.5 12h2.1"></path>
+          <path d="M5.2 5.2l1.5 1.5"></path>
+          <path d="M17.3 17.3l1.5 1.5"></path>
+          <path d="M18.8 5.2l-1.5 1.5"></path>
+          <path d="M6.7 17.3l-1.5 1.5"></path>
+        </g>
+      </svg>
+    </button>
+  </aside>
 <main class="page case" id="main">
   <a class="back" href="../../#work">Work</a>
   <img class="case-cover" src="../../assets/images/9REVzFUQ6uCuavGl8Y809GJALQE.png" alt="Augmented Reality Try-On">
@@ -43,6 +87,7 @@
     <a href="../../work/tovi/">Tovi →</a>
   </nav>
 </main>
-<script src="../../assets/site.js?v=20261231e"></script>
+</div>
+<script src="../../assets/site.js?v=20261231e5"></script>
 </body>
 </html>
